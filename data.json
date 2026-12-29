@@ -1,0 +1,32 @@
+[
+  {
+    "branch": "ECE",
+    "subject": "VLSI Design",
+    "syllabus": "UNIT I: Introduction to IC technology; MOS, PMOS, NMOS, CMOS, BiCMOS; Ids–Vds relationships; MOS threshold voltage; gm, gds, figure of merit; pass transistor logic; NMOS inverter; pull-up strategies; CMOS inverter analysis and design; BiCMOS inverters. UNIT II: VLSI design flow; MOS layers; stick diagrams; design rules; layout concepts; transistor layout diagrams for NMOS and CMOS inverters and gates; scaling of MOS circuits. UNIT III: Logic gates and complex gates; switch logic; alternative gate circuits; time delays; driving large capacitive loads; wiring capacitance; fan-in and fan-out. UNIT IV: Data path subsystems including shifters, adders, ALUs, multipliers, parity generators, comparators, zero/one detectors, counters; array subsystems such as SRAM, DRAM, ROM, serial memories. UNIT V: Programmable logic devices—PLA, PAL, standard cells, FPGAs, CPLDs; CMOS testing, test principles, design-for-test strategies, chip-level test techniques.",
+    "youtube": "https://youtube.com/playlist?list=PLgwJf8NK-2e6au9bX9P_bA3ywxqigCsaC&si=13Mh31XLd3YpQfhn"
+  },
+  {
+    "branch": "ECE",
+    "subject": "Microprocessors & Microcontrollers",
+    "syllabus": "UNIT I: Introduction to microprocessors; evolution of advanced microprocessors (8085, 8086, 8088, 80186, 286, 386, 486, Pentium). Introduction to 8086: features, register organization, architecture, signal description, memory segmentation, physical memory organization, minimum and maximum mode systems, timing diagrams. UNIT II: 8086 instruction formats, addressing modes, instruction set, assembler directives, macros; programming involving logical, branch, call instructions, sorting, string manipulation; interrupts of 8086 and interrupt procedure. UNIT III: Introduction to microcontrollers; 8051 overview and architecture; I/O ports; memory organization; addressing modes; instruction set; real-time control using timer interrupts, external interrupts, serial communication interrupts; programming timers and counters. UNIT IV: Interfacing chips—8255, 8253, 8251, 8257; interfacing keyboards, LCD, stepper motor, ADC, DAC, and memory. UNIT V: ARM architecture—processor fundamentals, registers, CPSR, pipeline, exceptions, interrupts, interrupt vector table; ARM instruction set—data processing, branch, load-store, software interrupt, PSR instructions, loading constants, conditional execution; introduction to Thumb instructions.",
+    "youtube": "https://youtube.com/playlist?list=PLBlnK6fEyqRgyFCCgqdcBowmSp_BTKs4F&si=4_IomCvczWOVA3RZ"
+  },
+  {
+    "branch": "ECE",
+    "subject": "Digital Signal Processing (DSP)",
+    "syllabus": "UNIT I: Introduction to DSP; classification of discrete-time signals and systems; conversion of continuous signals to discrete signals; LCCDE—zero-input, zero-state, impulse, and step responses; frequency-domain representation of discrete-time signals and systems. UNIT II: Discrete Fourier Series (DFS), properties; Discrete Fourier Transform (DFT), properties, convolution using DFT, overlap-add and overlap-save methods; relationship between DTFT, DFS, DFT and Z-transform; FFT algorithms—Radix-2 DIT and DIF, inverse FFT. UNIT III: IIR digital filters—analog filter approximations (Butterworth, Chebyshev); design using impulse invariant, step invariant, bilinear transformation, spectral transformations. UNIT IV: FIR digital filters—characteristics, frequency response; design using Fourier method, window techniques, frequency sampling technique; comparison of FIR and IIR filters. UNIT V: Realization of digital filters—Z-transform applications, solving difference equations, system function, stability, frequency response; realization forms: direct, canonic, cascade, parallel; multirate DSP—decimation, interpolation, sampling rate conversion by I/D and spectrum analysis.",
+    "youtube": "https://youtube.com/playlist?list=PLXOYj6DUOGrpVb7_cCB1pZuGH4BFlp61B&si=8627OnXA6eeYIhIv"
+  },
+  {
+    "branch": "ECE",
+    "subject": "Signals and Systems",
+    "syllabus": "UNIT I: Classification of signals—CT/DT, periodic/aperiodic, even/odd, energy/power; operations: shifting, scaling, reversal; elementary signals including impulse, step and exponential. UNIT II: Characteristics of systems—linear/nonlinear, time-invariant/time-variant, causal/non-causal, stable/unstable, memoryless/dynamic; LTI system response via convolution and impulse response. UNIT III: Fourier series and Fourier transform—properties including linearity, shifting, convolution and modulation; frequency-domain representation of LTI systems. UNIT IV: Laplace transform—ROC, inverse Laplace, stability; Z-transform—definition, ROC, inverse Z-transform; Z-domain analysis of LTI systems. UNIT V: Sampling theorem, aliasing, Nyquist rate, reconstruction; quantization basics; introduction to AM and FM modulation concepts.",
+    "youtube": "https://youtube.com/playlist?list=PLBlnK6fEyqRhG6s3jYIU48CqsT5cyiDTO&si=3IN0HKUaI5ozTG6F"
+  },
+  {
+    "branch": "ECE",
+    "subject": "Wireless Communication",
+    "syllabus": "UNIT I: Introduction to wireless communication; evolution from 1G to 5G; wireless channel characteristics; spectrum allocation; frequency reuse; cellular concepts—cell splitting, sectoring, handoff. UNIT II: Wireless propagation—path loss models, free-space propagation, multipath effects (fading, delay spread, Doppler shift); large-scale and small-scale fading; diversity techniques. UNIT III: Modulation techniques—ASK, FSK, PSK, QPSK, QAM; spread spectrum (DSSS, FHSS); OFDM fundamentals. UNIT IV: Multiple access techniques—FDMA, TDMA, CDMA, OFDMA; random access methods; introduction to MIMO. UNIT V: Wireless standards—GSM, GPRS, EDGE, 3G (UMTS), 4G (LTE), basics of 5G NR; Wi-Fi (802.11), Bluetooth, RFID overview.",
+    "youtube": "https://youtube.com/playlist?list=PLm_MSClsnwm9u9UCi58RsSx9VnbvHh6OQ&si=0jm4UOLSzJjRoNtN"
+  }
+]
